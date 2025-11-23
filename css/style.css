@@ -1,0 +1,74 @@
+*{
+  margin: 0%;
+  padding: 0%;
+}
+
+nav{
+  padding:15px 0px;
+  border-bottom:1px solid #ccc;
+}
+
+nav ul{
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+
+}
+
+
+nav a{
+  text-decoration: none;
+   font-family: "Roboto", sans-serif;
+   color: #555;
+   border-bottom: 1px solid transparent;
+   transition: 0.3s;
+}
+
+nav li:hover > a{
+  color: orange;
+  border-color: orangered;
+  font-weight: 600;
+ 
+}
+
+nav .submenu{
+  position: absolute;
+  display: block;
+  background-color: white;
+  border: 1px solid #ccc;
+  border-top: 5px solid orangered;
+  min-width: 200px;
+  padding: 15px 10px;
+  margin-top: 50px;
+  opacity: 0;
+  visibility: hidden;
+  transform: 0.3s;
+}
+
+nav li:hover > .submenu{
+  opacity: 1;
+  margin-top: 0%;
+  visibility: visible;
+}
+
+nav li .submenu li a{
+  display: inline-block;
+  padding: 5px;
+}
+nav li .submenu li:hover a{
+  margin-left: 10px;
+}
+
+nav .submenu .submenu{
+  left: 100%;
+  top: 0%;
+}
+
+
+
+nav .submenu li{
+  position: relative;
+
+}
+
